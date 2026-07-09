@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karanam Charan Teja — Portfolio</title>
+  
+  <!-- Premium Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Glowing Background Blobs -->
+  <div class="blob-glow blob-glow--1" aria-hidden="true"></div>
+  <div class="blob-glow blob-glow--2" aria-hidden="true"></div>
+  
+  <!-- Grid Overlay for Developer Vibe -->
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__brand">Charan Teja</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav__links" id="navLinks">
+      <a href="#about">about</a>
+      <a href="#skills">skills</a>
+      <a href="#projects">projects</a>
+      <a href="#achievements">achievements</a>
+      <a href="#contact">contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero__inner">
+      <p class="hero__eyebrow">Who am I</p>
+      <h1 class="hero__name">Karanam Charan<br>Teja</h1>
+      <p class="hero__role">
+        <span class="type" id="typeTarget"></span>
+      </p>
+      <p class="hero__desc">
+        B.Tech Computer Science student building small, useful things on the web —
+        and figuring out how far AI tools and prompt engineering can push a solo builder.
+      </p>
+      <div class="hero__actions">
+        <a href="#projects" class="btn btn--primary">See my work</a>
+        <a href="#contact" class="btn btn--ghost">Get in touch</a>
+      </div>
+      <div class="hero__socials">
+        <a href="https://github.com/Karanamcharanteja" target="_blank" rel="noopener" aria-label="GitHub">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/karanam-charan-teja-b9676a358" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn ↗</a>
+        <a href="mailto:charantejakaranam2007@gmail.com" aria-label="Email">Email ↗</a>
+      </div>
+    </div>
+    <div class="hero__graphic" aria-hidden="true">
+      <div class="logo-box">
+        <div class="logo-box__glow"></div>
+        <div class="logo-box__content">
+          <span class="logo-char logo-char--c">C</span>
+          <span class="logo-char logo-char--t">T</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <p class="section__eyebrow">about</p>
+    <div class="about__grid">
+      <div>
+        <h2 class="section__title">Career objective</h2>
+        <p class="about__text">
+          Enthusiastic Computer Science student aiming to leverage technical skills in software
+          development and emerging technologies to build innovative solutions and grow as a
+          technology professional.
+        </p>
+        <ul class="about__interests">
+          <li>Web development &amp; software engineering</li>
+          <li>Artificial intelligence &amp; generative AI</li>
+          <li>Prompt engineering &amp; AI-assisted building</li>
+          <li>Competitive problem solving &amp; hackathons</li>
+        </ul>
+      </div>
+      <div class="about__card">
+        <h3>Education</h3>
+        <div class="edu-timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h4 class="edu__school">Vignan Institute of Information Technology</h4>
+                <span class="badge">CGPA 8.2</span>
+              </div>
+              <p class="edu__detail">B.Tech, Computer Science &amp; Engineering</p>
+              <span class="timeline-date">2024 – 2028</span>
+            </div>
+          </div>
+          
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h4 class="edu__school">Sri Chaitanya Junior College</h4>
+                <span class="badge">84%</span>
+              </div>
+              <p class="edu__detail">Intermediate</p>
+              <span class="timeline-date">2022 – 2024</span>
+            </div>
+          </div>
+          
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h4 class="edu__school">Chalapathi Public School</h4>
+                <span class="badge">75%</span>
+              </div>
+              <p class="edu__detail">SSC</p>
+              <span class="timeline-date">2022</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section--alt" id="skills">
+    <p class="section__eyebrow">skills</p>
+    <h2 class="section__title">What I work with</h2>
+    <div class="skills__grid">
+      <div class="skill__card">
+        <h3>Languages</h3>
+        <div class="tags">
+          <span class="tag">C</span><span class="tag">Python</span><span class="tag">Java (OOP)</span>
+        </div>
+      </div>
+      <div class="skill__card">
+        <h3>Web</h3>
+        <div class="tags">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">React (beginner)</span>
+        </div>
+      </div>
+      <div class="skill__card">
+        <h3>Frameworks</h3>
+        <div class="tags">
+          <span class="tag">Django</span><span class="tag">Flask</span><span class="tag">Node.js</span>
+        </div>
+      </div>
+      <div class="skill__card">
+        <h3>Tools</h3>
+        <div class="tags">
+          <span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span><span class="tag">Vercel</span><span class="tag">AI Tools</span>
+        </div>
+      </div>
+      <div class="skill__card">
+        <h3>Database</h3>
+        <div class="tags">
+          <span class="tag">MySQL</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <p class="section__eyebrow">projects</p>
+    <h2 class="section__title">Things I've built</h2>
+    <div class="projects__grid">
+
+      <article class="project__card">
+        <div class="project__top">
+          <span class="project__year">2026</span>
+          <h3>Smart Internship Eligibility Finder</h3>
+        </div>
+        <p>
+          A web app that helps students find internships that match their profile. Includes a
+          student profile system, an admin dashboard for managing opportunities, and eligibility
+          matching logic to streamline selection.
+        </p>
+        <div class="tags">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">AI Tools</span>
+        </div>
+        <a class="project__link" href="https://edumatch-xi.vercel.app/" target="_blank" rel="noopener">View Site ↗</a>
+      </article>
+
+      <article class="project__card">
+        <div class="project__top">
+          <span class="project__year">2026</span>
+          <h3>Mid Day Meals Management</h3>
+        </div>
+        <p>
+          A web application designed to track and manage nutritional meal distribution in schools. 
+          Streamlines ingredient inventory, scheduling, and child meal records with simple administration.
+        </p>
+        <div class="tags">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Vercel</span>
+        </div>
+        <a class="project__link" href="https://mid-day-meal-management.vercel.app/" target="_blank" rel="noopener">View Site ↗</a>
+      </article>
+
+      <article class="project__card">
+        <div class="project__top">
+          <span class="project__year">2026</span>
+          <h3>AI Prompt War — Student Journey Website</h3>
+        </div>
+        <p>
+          A static site built for a time-bound competition, tracing a student's journey from
+          fresher to senior. Content and layout were shaped using AI tools and prompt engineering.
+        </p>
+        <div class="tags">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Prompt Engineering</span>
+        </div>
+        <a class="project__link" href="https://campus-story-mini-website.vercel.app/" target="_blank" rel="noopener">View Site ↗</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="section section--alt" id="achievements">
+    <p class="section__eyebrow">achievements</p>
+    <h2 class="section__title">Wins &amp; participation</h2>
+    <div class="achievements__list">
+      <div class="achievement__row">
+        <span class="achievement__badge">Top 5</span>
+        <div class="achievement__info">
+          <p class="achievement__title">Unstop Prompt War Competition</p>
+          <p class="achievement__meta">Winner (Top 5) · 2026</p>
+        </div>
+        <a class="achievement__link-btn" href="https://drive.google.com/file/d/1bcRlBq3sjmL8uxM8ssL4n3QhICWgIVDn/view?usp=drive_link" target="_blank" rel="noopener">View Certificate ↗</a>
+      </div>
+      
+      <div class="achievement__row">
+        <span class="achievement__badge achievement__badge--outline">Participant</span>
+        <div class="achievement__info">
+          <p class="achievement__title">ExtenHack Chrome Extension Hackathon</p>
+          <p class="achievement__meta">Team hackathon · 2026</p>
+        </div>
+        <a class="achievement__link-btn" href="https://drive.google.com/file/d/1misWefJ3Ms7vPUCJRvzQXMgTd2b67aVW/view?usp=drive_link" target="_blank" rel="noopener">View Certificate ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <p class="section__eyebrow">contact</p>
+    <h2 class="section__title">Let's talk</h2>
+    <p class="contact__desc">Open to internships, collaborations, and anything that involves building.</p>
+    <div class="contact__grid">
+      <a class="contact__card" href="mailto:charantejakaranam2007@gmail.com">
+        <span class="contact__label">Email</span>
+        <span class="contact__value">charantejakaranam2007@gmail.com</span>
+      </a>
+      <a class="contact__card" href="tel:+919182587802">
+        <span class="contact__label">Phone</span>
+        <span class="contact__value">+91 91825 87802</span>
+      </a>
+      <a class="contact__card" href="https://www.linkedin.com/in/karanam-charan-teja-b9676a358" target="_blank" rel="noopener">
+        <span class="contact__label">LinkedIn</span>
+        <span class="contact__value">karanam-charan-teja</span>
+      </a>
+      <a class="contact__card" href="https://github.com/Karanamcharanteja" target="_blank" rel="noopener">
+        <span class="contact__label">GitHub</span>
+        <span class="contact__value">Karanamcharanteja</span>
+      </a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Built with HTML, CSS &amp; JS · © 2026 Karanam Charan Teja</p>
+    <button id="topBtn" class="footer__top" aria-label="Back to top">↑ top</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
